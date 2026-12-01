@@ -1,6 +1,6 @@
 <div align="center">
 
-# dotlace
+<img src="assets/logo.svg" alt="dotlace" width="420">
 
 > A small command line tool that symlinks the config files in your dotfiles repo into your home folder. It has no dependencies, never deletes anything, and shows you what it will do before it does it.
 
